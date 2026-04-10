@@ -1,0 +1,6 @@
+com\alekhya\tracker\model\Student.class
+com\alekhya\tracker\controller\StudentController.class
+com\alekhya\tracker\service\StudentService.class
+com\alekhya\tracker\dto\DashboardResponse.class
+com\alekhya\tracker\StudentTrackerApplication.class
+com\alekhya\tracker\controller\DashboardController.class

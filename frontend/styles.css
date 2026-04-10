@@ -1,0 +1,37 @@
+body {
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 12px;
+}
+
+.danger-card {
+    background: #fff4f4;
+}
+
+.badge-low {
+    background: #d1f7dc;
+    color: #1a7f37;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.badge-medium {
+    background: #fff0c2;
+    color: #9a6700;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.badge-high {
+    background: #ffe0e0;
+    color: #b42318;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
